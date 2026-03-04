@@ -3,7 +3,7 @@ from barcode_utils import gerarCodigoBarra
 from popup import previewEtiqueta
 
 def gerar_preview_ppla(codigo):
-    largura, altura = 600, 600
+    largura, altura = 600, 400
     imagem = Image.new("RGB", (largura, altura), "white")
     draw = ImageDraw.Draw(imagem)
 
